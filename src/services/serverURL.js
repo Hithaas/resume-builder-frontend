@@ -1,0 +1,1 @@
+export const serverURL = 'https://resume-builder-kg42.onrender.com'

@@ -1,0 +1,9 @@
+*{
+    font-family: "Playfair Display", serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.bg{
+    background-color: rgb(50,150,145);
+}

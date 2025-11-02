@@ -1,0 +1,11 @@
+#bg1{
+    background-image: url('https://media.istockphoto.com/id/1471886613/photo/mature-businesswoman-smiles-encouragingly-at-unrecognizable-female-job-applicant.jpg?s=612x612&w=0&k=20&c=iptlFp50WMHKZ-VDJPVFR0Ar0RYUOoh3K2H29hb1HW4=');
+    width: 100%;
+    height:500px;
+    background-size: cover;
+    background-position: top;
+    background-attachment: fixed;
+}
+.box{
+    background-color: rgba(0, 0, 0, 0.438);
+}
